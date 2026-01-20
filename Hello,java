@@ -1,0 +1,11 @@
+class Main{
+    public static void main(String[] args){
+        HastSet<integer> set = new HashSet<>();
+    int nums={1,2,3,4,5,1};
+    if(!set.add(num)){
+        System.out.print("Duplicate");
+
+    }
+    System.out.print(set);
+    }
+}
